@@ -7,9 +7,11 @@ tmp.wasm
 # rust-inject workflow build artifacts
 rust-inject/source-extensions/wasm/
 rust-inject/prebuilt-plugin/wasm/
+rust-inject/sxt-example/wasm/
 
 # lib_alpha distribution artifacts
 rust-inject/lib_alpha/dist/
+rust-inject/lib_sxt/dist/
 
 # Rust build artifacts
 rust-inject/**/target/
